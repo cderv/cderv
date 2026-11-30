@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Christophe Dervieux&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Commits  (last year) : 2924, Total PRs: 2256, Total PRs Merged: 2088, Total PRs Reviewed: 240, Total Issues: 2233, Contributed to (last year): 87</desc>
+        <desc id="descId">Total Commits  (last year) : 2936, Total PRs: 2281, Total PRs Merged: 2112, Total PRs Reviewed: 240, Total Issues: 2254, Contributed to (last year): 90</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 15.724255228179146;
+        stroke-dashoffset: 15.72430656174118;
       }
     }
   
@@ -135,7 +135,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 15.724255228179146;
+        stroke-dashoffset: 15.72430656174118;
       }
     }
   
@@ -291,7 +291,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >2.2k</text>
+      >2.3k</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -306,7 +306,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >87</text>
+      >90</text>
     </g>
   </g>
     </svg>
